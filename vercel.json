@@ -1,1 +1,1 @@
-{"$schema":"https://openapi.vercel.sh/vercel.json","cleanUrls":false}
+{"buildCommand":"npm run build:data","outputDirectory":"public"}
